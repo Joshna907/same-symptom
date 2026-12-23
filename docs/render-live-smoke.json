@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "origin": "https://same-symptom.onrender.com",
+  "policy": "nemotron",
+  "tls_verified": true,
+  "cross_session_isolation": true,
+  "recovered": 2,
+  "export_verified": true,
+  "replay_verified": true,
+  "model_live_verified": true,
+  "export_sha256": "4adf33a14c4d24c5225a2352b2f90686b8b4564ebe4ddf491624bb3ded1611fe"
+}
