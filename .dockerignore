@@ -1,0 +1,11 @@
+*
+!requirements.lock
+!backend.py
+!security.py
+!production.py
+!server.py
+!render_server.py
+!preflight.py
+!maintenance.py
+!static/
+!static/**

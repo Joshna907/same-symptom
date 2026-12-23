@@ -1,0 +1,9 @@
+.data/
+__pycache__/
+.env
+*.sqlite3*
+evaluation.json
+secrets/
+backups/
+.env.*
+!.env.example

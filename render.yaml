@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: same-symptom
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    dockerCommand: python render_server.py
+    healthCheckPath: /healthz
+    numInstances: 1
+    envVars:
+      - key: PORT
+        value: "10000"
+      - key: DATABASE_PATH
+        value: /tmp/same-symptom/lab.sqlite3
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: GMI_API_KEY
+        sync: false
+      - key: DAILY_MODEL_LIMIT
+        value: "200"
+      - key: SESSION_MODEL_LIMIT
+        value: "28"
+      - key: IP_MODEL_LIMIT
+        value: "56"
